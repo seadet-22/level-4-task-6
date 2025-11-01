@@ -1,0 +1,31 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n;
+    cin >> n;
+
+    if (n <= 0) {
+        cout << "Eded sayi duzgun deyil!";
+        return 0;
+    }
+
+    int eded;
+    cin >> eded;
+    int enBoyuk = eded, enKicik = eded;
+    double cem = eded;
+
+    for (int i = 1; i < n; i++) {
+        cin >> eded;
+        cem += eded;
+
+        if (eded > enBoyuk) enBoyuk = eded;
+        if (eded < enKicik) enKicik = eded;
+    }
+
+    cout << "En boyuk: " << enBoyuk << endl;
+    cout << "En kicik: " << enKicik << endl;
+    cout << "Orta: " << cem / n << endl;
+
+    return 0;
+}
